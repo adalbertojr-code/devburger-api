@@ -1,1 +1,1 @@
-module.exports = { secret: 'devburger-secret', expiresIn: '5d' }
+module.exports = { secret: process.env.AUTH_SECRET, expiresIn: '5d' }

@@ -1,4 +1,3 @@
-cat > README.md << 'EOF'
 # DevBurger API
 
 API de uma hamburgueria construída na formação Full Stack do DevClub: cadastro e login com JWT, categorias e produtos com upload de imagem, pedidos e pagamento com Stripe.
@@ -68,4 +67,3 @@ Imagens enviadas ficam em `/category-file/<arquivo>` e `/product-file/<arquivo>`
 ## Autor
 
 Adalberto Júnior — AI Engineer em especialização.
-EOF

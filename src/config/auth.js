@@ -1,0 +1,1 @@
+module.exports = { secret: 'devburger-secret', expiresIn: '5d' }

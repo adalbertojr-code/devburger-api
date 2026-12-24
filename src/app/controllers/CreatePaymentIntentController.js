@@ -1,5 +1,5 @@
 const Stripe = require('stripe')
-const stripe = new Stripe('sk_test_51...')
+const stripe = new Stripe(process.env.STRIPE_SECRET_KEY)
 
 class CreatePaymentIntentController {
   async store(request, response) {
